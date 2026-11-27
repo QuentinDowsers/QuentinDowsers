@@ -1,0 +1,45 @@
+# Save this file as .github/workflows/stats.yml in the profile repository.
+#
+# Rebuilds stats.svg every night with make_stats.py and commits it only when the
+# numbers changed. GitHub disables scheduled workflows in a public repository
+# after 60 days without repository activity; re-enable it from the Actions tab.
+name: Update stats card
+
+on:
+  schedule:
+    - cron: "23 3 * * *" # every day at 03:23 UTC
+  workflow_dispatch: # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: [make_stats.py, .github/workflows/stats.yml]
+
+permissions:
+  contents: write # to push stats.svg
+
+concurrency:
+  group: stats
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build stats.svg
+        env:
+          GITHUB_TOKEN: ${{ github.token }} # only raises the search API limits; every repository read is public
+        run: python3 make_stats.py --strict
+
+      - name: Commit if the card changed
+        run: |
+          git add stats.svg
+          if git diff --cached --quiet; then
+            echo "stats.svg is unchanged"
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Update stats card"
+          git push
