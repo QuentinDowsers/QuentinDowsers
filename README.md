@@ -1,7 +1,3 @@
-[![Quentin@Dowsers' GitHub stats](https://github-readme-stats.vercel.app/api?username=QuentinDowsers&theme=nord)](https://github.com/anuraghazra/github-readme-stats)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=QuentinDowsers&layout=compact&theme=nord)
-
-
 <p align="center">
   <a href="https://www.dowsers.finance">
     <img src="banner.svg" alt="Quentin Anès, Lead Dev and formal methods developer at Dowsers, standards expert at ISO/TC 307 and AFNOR">
@@ -27,6 +23,10 @@ Lead Dev et développeur méthodes formelles chez [Dowsers](https://www.dowsers.
 - **Méthodes formelles.** Écrire précisément ce qu'un smart contract doit faire, puis prouver qu'il le fait, dans tous les états atteignables. Un test vérifie les cas auxquels quelqu'un a pensé&nbsp;; une preuve couvre aussi ceux auxquels personne n'a pensé.
 - **Normalisation.** Je suis expert en normalisation à l'[ISO/TC 307](https://www.iso.org/committee/6266604.html), le comité technique de l'ISO consacré à la blockchain et aux technologies de registres distribués, et à l'[AFNOR](https://www.afnor.org).
 - **Open source.** Une partie de l'outillage Dowsers est publique&nbsp;: [dolmos](https://github.com/Dowsers/dolmos) (test symbolique de smart contracts EVM), [PaSTTeL](https://github.com/Dowsers/PaSTTeL) (analyse de terminaison et de non-terminaison) et [Scobelix](https://github.com/Dowsers/Scobelix) (décompilateur de bytecode EVM).
+
+<p align="center">
+  <img src="stats.svg" alt="Public GitHub activity, counted across my profile and the public Dowsers repositories, all branches">
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/quentinanes/">LinkedIn</a> ·
