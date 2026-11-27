@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.dowsers.finance">
-    <img src="banner.svg" alt="Quentin Anes, Lead Dev and formal methods developer at Dowsers, standards expert at ISO/TC 307 and AFNOR">
+    <img src="banner.svg" alt="Quentin Anès, Lead Dev and formal methods developer at Dowsers, standards expert at ISO/TC 307 and AFNOR">
   </a>
 </p>
 
